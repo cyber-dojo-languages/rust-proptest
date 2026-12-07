@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/rust:009d3bb@sha256:38648d01c2d15b8f504586108bdef781399cde85e2656405c9f8dd4f9c21c925
+FROM ghcr.io/cyber-dojo-languages/rust:dfc4ed1@sha256:d30bd636d8a9a173456a1f5009596fc2a4327f62a45f2b9c75f3f2e4a214fe5b
 LABEL maintainer=jon@jaggersoft.com
 
 COPY ./install.sh .
